@@ -1,0 +1,17 @@
+Event Triggered: University examination starts tomorrow!
+Sending Notifications...
+
+Email sent to student@gmail.com: University examination starts tomorrow!
+SMS sent to 9876543210: University examination starts tomorrow!
+
+Doxygen Documentation
+The comments beginning with /** ... */ can be processed by Doxygen to generate program
+documentation.
+Example command:
+doxygen -g
+
+
+This creates a default Doxyfile.
+Then run:
+doxygen Doxyfile
+The generated documentation can usually be viewed from the HTML output folder.
